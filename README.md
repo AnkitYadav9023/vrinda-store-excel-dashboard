@@ -1,3 +1,5 @@
+![Dashboard Preview](Dashboard.png)
+
 # Vrinda Store Annual Sales Dashboard (Excel)
 
 ## 📊 Project Overview
@@ -27,3 +29,4 @@ An interactive dashboard is created to track sales performance and customer beha
 - Data aggregation using pivot tables
 - Interactive dashboard creation
 - Business insights generation
+
